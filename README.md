@@ -223,6 +223,7 @@ npm run preview
 - [性能测试报告](docs/PERFORMANCE_TEST_REPORT.md)
 - [真实调用日志说明](docs/RUNTIME_LOG_GUIDE.md)
 - [创意规划 PPT 内容骨架](docs/CREATIVE_PLAN_STAGE1.md)
+- [PPT 设计与图片提示词](docs/PPT_DESIGN_AND_IMAGE_PROMPTS.md)
 - [Codex QA 过程记录](docs/CODEX_QA_PROCESS.md)
 - [Issue 开发记录建议](docs/ISSUE_RECORD_GUIDE.md)
 - [项目任务书](docs/00-project-charter.md)

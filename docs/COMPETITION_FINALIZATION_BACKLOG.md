@@ -33,6 +33,7 @@
 | GitHub commit 记录 | `docs/CODEX_QA_PROCESS.md`；`docs/FINAL_SUBMISSION_PACKAGE.md` | commit hash、message、验证结果 | 否 |
 | 模型与算力适配证据 | `README.md`；`docs/TECHNICAL_DESIGN.md`；`docs/PERFORMANCE_TEST_REPORT.md` | 模型名、平台、调用证据、日志 | 否 |
 | 第三方 License | `docs/THIRD_PARTY_LICENSES.md`；`docs/OPEN_SOURCE_ATTRIBUTION.md` | 依赖、素材、授权状态 | 否 |
+| 正式 PPT 文件 | `docs/CREATIVE_PLAN_STAGE1.md`；`docs/PPT_DESIGN_AND_IMAGE_PROMPTS.md` | 根据 PPT 骨架和每页图片提示词制作正式 `.pptx` | 否 |
 
 ## 3. 不需要再新增大量文档的说明
 

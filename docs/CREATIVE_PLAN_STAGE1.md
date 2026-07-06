@@ -148,3 +148,9 @@ flowchart LR
 - 不要出现真实 API Key 或部署平台 token。
 - 未完成的能力应写成“后续规划”。
 - 演示截图应优先展示核心闭环，而不是只展示视觉动效。
+
+## 14. GPT Image 视觉生成提示词
+
+每页视觉图提示词见：
+
+`docs/PPT_DESIGN_AND_IMAGE_PROMPTS.md`

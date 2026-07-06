@@ -25,6 +25,7 @@
 | --- | --- | --- |
 | README 完整文档 | `README.md` | 已有 |
 | 创意规划 PPT 内容骨架 | `docs/CREATIVE_PLAN_STAGE1.md` | 已有 |
+| PPT 设计与图片提示词 | `docs/PPT_DESIGN_AND_IMAGE_PROMPTS.md` | 已有 |
 | 技术说明文档 | `docs/TECHNICAL_DESIGN.md` | 已有 |
 | 部署指南 | `docs/DEPLOYMENT_GUIDE.md` | 已有 |
 | 项目架构说明 | `docs/PROJECT_ARCHITECTURE_AND_UNDERSTANDING.md` | 已有 |
